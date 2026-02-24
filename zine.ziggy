@@ -1,5 +1,5 @@
 Site {
-    .title = "Welcome, I'm Bernard Assan!",
+    .title = "Bernard Assan",
     .host_url = "https://bernardassan.me",
     .content_dir_path = "content",
     .layouts_dir_path = "layouts",
